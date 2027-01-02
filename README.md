@@ -6,10 +6,10 @@
 
 <h1 align="center">Baran Bozkurt</h1>
 
-<p align="center"><strong>Mathematics &amp; AI Engineer</strong></p>
+<p align="center"><strong>E-Commerce @ Inditex | Data Analysis &amp; Automation</strong></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=E34234&center=true&vCenter=true&width=720&height=45&lines=Mathematics+graduate+%40+Ege+University+%E2%80%94+GPA+3.44;From+proofs+to+production+systems;Building+AI+products%2C+analytics+%26+full-stack+apps;Honest+numbers+%E2%80%94+every+one+with+a+source;Proof%2C+after+dark." alt="What I do" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=E34234&center=true&vCenter=true&width=720&height=45&lines=E-commerce+%40+Inditex%2C+Istanbul;Mathematics+graduate+%40+Ege+University;From+proofs+to+production+systems;Building+AI+products%2C+analytics+%26+full-stack+apps;Honest+numbers+%E2%80%94+every+one+with+a+source;Proof%2C+after+dark." alt="What I do" />
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 Mathematics &amp; Statistics · Machine Learning &amp; Predictive Analytics · AI Product Development · LLM Applications &amp; Agentic Workflows · Operations Research &amp; Optimization · Full-Stack SaaS Development · Business Intelligence &amp; Decision Support Systems
 
-I'm a **mathematics graduate** (Ege University, GPA **3.44**) who moved from proofs to production — building ML pipelines that catch their own data leakage, a CP-SAT scheduler running in a real retail store, and full-stack apps on top of them. Whatever I ship, I hold to one standard: on my site, **every metric links to its source.**
+I work in **e-commerce at Inditex in Istanbul**, supporting marketplace operations for seven brands. I'm a **mathematics graduate** (Ege University, GPA **3.44**), and on the side I've built ML pipelines that catch their own data leakage, a CP-SAT shift scheduler used in a real retail store, and full-stack apps. Whatever I ship, I hold to one standard: on my site, **every metric links to its source.**
 
 ---
 
@@ -39,7 +39,8 @@ I'm a **mathematics graduate** (Ege University, GPA **3.44**) who moved from pro
 
 - 🎓 &nbsp;**BSc Mathematics** — Ege University · GPA **3.44** · graduated 4th in department
 - 🧪 &nbsp;**AI / Software Engineering Intern** — Bluesense AI · SFU VentureLabs · Mitacs *(Oct 2025 – Feb 2026)*
-- 🛍️ &nbsp;**Sales Advisor &amp; Shift Coordinator** — Zara / Inditex · where my CP-SAT shift-scheduling work began
+- 🛒 &nbsp;**E-Commerce Intern** — Inditex, Istanbul *(Nov 2026 – present)*
+- 🛍️ &nbsp;**Sales Assistant, then Master/Coach** — ZARA, Izmir · where my CP-SAT shift-scheduling work began *(Apr 2024 – Oct 2026)*
 
 ---
 
@@ -89,11 +90,10 @@ I'm a **mathematics graduate** (Ege University, GPA **3.44**) who moved from pro
   <tr>
     <td valign="top">
       <h3>🔔 <a href="https://baranbozkurt.online">Personal Portfolio — baranbozkurt.online</a> &nbsp;<img src="https://img.shields.io/badge/LIVE-E34234?style=flat-square&logoColor=white" /></h3>
-      <p>My flagship — a data-science portfolio built as an interactive case study. A multi-page Next.js app with GSAP motion, a live tech ↔ project knowledge map, and one rule I don't break: <strong>every number links to its source.</strong></p>
+      <p>My portfolio: what I do at Inditex, the projects behind it, and a map of which tool was used where. One rule I don't break: <strong>every number states its source.</strong></p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" />
         <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel" />
       </p>
@@ -106,7 +106,7 @@ I'm a **mathematics graduate** (Ege University, GPA **3.44**) who moved from pro
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/barkobt/ZaraTraining">ZaraTraining</a></h3>
+      <h3><a href="https://baranbozkurt.online/projects/pusula">PUSULA: Retail Training &amp; Scheduling</a></h3>
       <p>AI-powered workforce training &amp; shift-management platform for retail. Intelligent scheduling, performance tracking, training workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
@@ -116,7 +116,7 @@ I'm a **mathematics graduate** (Ege University, GPA **3.44**) who moved from pro
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/barkobt/shift-solver-api">Shift Solver API</a></h3>
+      <h3><a href="https://baranbozkurt.online/projects/shift-solver">Shift Solver API</a></h3>
       <p>CP-SAT workforce-optimization engine — FastAPI + Railway. Constraint programming for operationally feasible schedules; <strong>63.8% backtest overlap</strong> with real historical rosters.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python" />
